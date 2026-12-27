@@ -1,0 +1,327 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #202b3c;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 245px;
+  background: #17243a;
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  font-size: 23px;
+  margin-bottom: 45px;
+}
+
+.logo span {
+  color: #62a5ff;
+}
+
+.menu-title {
+  color: #8c9bb2;
+  font-size: 11px;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #b9c5d6;
+  padding: 13px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+  background: #2c4770;
+  color: white;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px solid #35435a;
+  padding-top: 20px;
+  margin-top: 20px;
+}
+
+.avatar {
+  background: #4285f4;
+  padding: 11px;
+  border-radius: 50%;
+}
+
+.profile strong,
+.profile small {
+  display: block;
+  font-size: 12px;
+}
+
+.profile small {
+  color: #aab8ca;
+  margin-top: 5px;
+}
+
+.main {
+  flex: 1;
+  padding: 35px;
+  min-width: 0;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 15px;
+}
+
+.topbar h1 {
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.topbar p,
+.panel-heading p,
+.quick-panel > p {
+  color: #8792a3;
+  font-size: 13px;
+}
+
+.primary-btn {
+  background: #3478ed;
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.stat-card,
+.panel {
+  background: white;
+  padding: 23px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(20, 40, 80, 0.04);
+}
+
+.stat-card span {
+  color: #7e8999;
+  font-size: 13px;
+}
+
+.stat-card h2 {
+  margin: 15px 0;
+  font-size: 27px;
+}
+
+.green { color: #16a36a; }
+.blue { color: #3478ed; }
+.orange { color: #e89b27; }
+
+.stat-card small {
+  font-size: 12px;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 10px;
+}
+
+.panel h3 {
+  margin-bottom: 8px;
+}
+
+.panel-heading a {
+  color: #3478ed;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+th {
+  color: #8792a3;
+  font-size: 12px;
+  padding: 14px 10px;
+  background: #f8f9fc;
+}
+
+td {
+  padding: 17px 10px;
+  font-size: 12px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.badge {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+.paid {
+  background: #e5f8ee;
+  color: #15945a;
+}
+
+.pending {
+  background: #fff4dc;
+  color: #c88a18;
+}
+
+.overdue {
+  background: #ffe8e8;
+  color: #dc4444;
+}
+
+.quick-panel > p {
+  margin-bottom: 20px;
+}
+
+.quick-panel button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 13px;
+  margin-bottom: 12px;
+  border: 1px solid #e7ebf2;
+  border-radius: 7px;
+  background: white;
+  cursor: pointer;
+  color: #35445b;
+}
+
+.quick-panel button:hover {
+  background: #f0f5ff;
+}
+
+.reminder {
+  background: #eef4ff;
+  padding: 17px;
+  border-radius: 8px;
+  margin-top: 22px;
+}
+
+.reminder strong {
+  font-size: 13px;
+}
+
+.reminder p {
+  color: #71809a;
+  font-size: 12px;
+  margin-top: 9px;
+  line-height: 1.5;
+}
+
+footer {
+  text-align: center;
+  color: #929baa;
+  font-size: 12px;
+  margin-top: 35px;
+}
+
+@media (max-width: 1000px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .sidebar {
+    width: 75px;
+    padding: 20px 8px;
+  }
+
+  .logo {
+    font-size: 12px;
+    writing-mode: vertical-rl;
+    margin: 0 auto 35px;
+  }
+
+  .menu-title,
+  .sidebar nav a,
+  .sidebar-bottom > a,
+  .profile strong,
+  .profile small {
+    font-size: 0;
+  }
+
+  .sidebar nav a {
+    text-align: center;
+    padding: 12px 3px;
+  }
+
+  .profile {
+    justify-content: center;
+  }
+
+  .main {
+    padding: 20px 12px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
